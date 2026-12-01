@@ -1,6 +1,10 @@
 {
   "name": "decky-trainers",
   "version": "0.2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raygunjohn/decky-trainers.git"
+  },
   "description": "Decky plugin that launches cheat trainers inside the running game's Proton prefix and drives their HATEOAS REST API from the Quick Access Menu",
   "type": "module",
   "scripts": {
